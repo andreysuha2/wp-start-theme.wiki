@@ -1,1 +1,3 @@
-Welcome to the wp-start-theme wiki!
+Привет!
+
+Это стартовая тема для разработки проекта на WordPress.
