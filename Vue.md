@@ -10,4 +10,16 @@
 
 * **components** - папка в которой лежат компоненты Vue.
 
+Т.е. шаги для использования Vue следующие:
+
+1. Создаём компонент в `src/framework/components`
+
+2. Регистрируем его в `src/framework/register.js` например так:
+```js
+// Пример регистрации компонента example-vue-component
+Vue.component("example-vue-component", require("./components/Example.vue").default
+```
+
+3. Теперь вы можете использовать кастомнный тег `<example-vue-component/>` в любом php шаблоне и он будет компилироваться в vue компонент.
+
 Перед использованием Vue на реальном проекте изучите его [документацию](https://ru.vuejs.org/)
